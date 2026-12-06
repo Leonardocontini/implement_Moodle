@@ -1,0 +1,37 @@
+# TODO: Copie este arquivo para terraform.tfvars e substitua pelos seus valores reais.
+#   cp terraform/terraform.tfvars.example terraform/terraform.tfvars
+#
+# ATENÇÃO: o arquivo terraform.tfvars está no .gitignore e NUNCA deve ser commitado.
+# Variáveis sensíveis também podem ser fornecidas sem arquivo, via variáveis de ambiente:
+#   export TF_VAR_db_username="seu_usuario"
+#   export TF_VAR_db_password="SuaSenhaForte123"
+# Isso é necessário para o workflow terraform-plan.yml no GitHub Actions.
+# -----------------------------------------------------------------------------
+
+# Região AWS — o Learn Lab exige us-east-1
+aws_region = "us-east-1"
+
+# Prefixo para nomear os recursos (ex: moodle-vpc, moodle-ec2)
+project_name = "moodle"
+
+# TODO: Substitua pelo seu IP público no formato x.x.x.x/32
+# Para descobrir seu IP: curl -s https://checkip.amazonaws.com
+ssh_allowed_cidr = "203.0.113.10/32"
+
+# Nome do key pair existente no Learner Lab (padrão: vockey)
+key_name = "vockey"
+
+# TODO: Substitua pela URL pública do seu fork no GitHub
+repo_url = "https://github.com/SEU-USUARIO/implement_Moodle.git"
+
+# -----------------------------------------------------------------------------
+# Banco de dados (valores fictícios — substitua antes de executar)
+# -----------------------------------------------------------------------------
+
+db_name = "moodle"
+
+# TODO: Substitua pelo usuário do banco (sem caracteres especiais problemáticos)
+db_username = "moodleuser"
+
+# TODO: Substitua por uma senha forte (mín. 8 caracteres, sem / @ " ou espaço)
+db_password = "TroqueEstaSenha123"
