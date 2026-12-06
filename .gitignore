@@ -164,3 +164,11 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
