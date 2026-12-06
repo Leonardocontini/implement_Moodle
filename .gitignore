@@ -46,7 +46,7 @@ web_modules/
 
 # TypeScript cache
 *.tsbuildinfo
-.kiro/
+
 
 # Optional npm cache directory
 .npm
@@ -172,3 +172,5 @@ vite.config.ts.timestamp-*
 *.tfstate.*
 *.tfvars
 !*.tfvars.example
+
+.venv
