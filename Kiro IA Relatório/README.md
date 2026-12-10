@@ -16,6 +16,8 @@ Cada sessão ou tarefa relevante gera um arquivo `.md` próprio com o registro d
 | [sessao-04-infraestrutura-terraform.md](./sessao-04-infraestrutura-terraform.md) | Implementação completa da infraestrutura Terraform (networking, database, compute) | 2026-12-03 |
 | [sessao-05-correcao-datas.md](./sessao-05-correcao-datas.md) | Correção das datas em todos os arquivos da pasta Kiro Workflow | 2026-12-03 |
 | [sessao-06-correcao-networking-main.md](./sessao-06-correcao-networking-main.md) | Correção do modules/networking/main.tf com recursos ausentes (VPC, subnets, IGW, route tables) | 2026-12-04 |
+| [sessao-07-documento-arquitetura.md](./sessao-07-documento-arquitetura.md) | Geração do docs/architecture-design.md a partir do template | 2026-12-04 |
+| [sessao-08-kiro-spec.md](./sessao-08-kiro-spec.md) | Adaptação da Kiro Spec do módulo compute para o formato exigido pela prova | 2026-12-04 |
 
 ---
 
